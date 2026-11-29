@@ -108,7 +108,6 @@ git switch -c feature/nombre-funcionalidad
 ## 6. Fuentes de datos
 
 - Renfe Open Data: https://data.renfe.com/
-- Proyecto de referencia: https://github.com/ComputingVictor/Renfetraso
 
 ## 7. Estado del proyecto
 
